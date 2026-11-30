@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { absoluteUrl } from "@/lib/site";
 
+// Required with `output: "export"`: build this file once as a static file.
+export const dynamic = "force-static";
+
 const ROUTES: { path: string; priority: number; changeFrequency: "weekly" | "monthly" }[] = [
   { path: "/", priority: 1, changeFrequency: "weekly" },
   { path: "/gallery", priority: 0.8, changeFrequency: "weekly" },
