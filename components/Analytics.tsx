@@ -3,9 +3,9 @@
 import Script from "next/script";
 import { useEffect } from "react";
 
-// Google Analytics 4. Set NEXT_PUBLIC_GA_ID=G-XXXXXXX in .env.local (and in the
-// hosting dashboard) to turn it on. Nothing loads when the ID is missing.
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+// Google Analytics 4 (property "Steve Hollar Concrete - Website").
+// NEXT_PUBLIC_GA_ID overrides the default measurement ID if set.
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-1Q6F715V39";
 
 declare global {
   interface Window {

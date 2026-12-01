@@ -58,10 +58,10 @@ export const metadata: Metadata = {
     description: SITE.description,
     images: ["/logo.png"],
   },
-  // Set NEXT_PUBLIC_GSC_VERIFICATION to the code from Search Console's "HTML tag" method.
-  verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION
-    ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION }
-    : undefined,
+  // Google Search Console ownership (HTML tag method). Keep this, or verification is lost.
+  verification: {
+    google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "nzWkNMhnKX9rfkItS8GG05dxxqyTY3cQpKSbAYeUjWU",
+  },
   manifest: "/site.webmanifest",
   icons: {
     icon: "/logo.png",
