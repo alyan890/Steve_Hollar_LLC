@@ -38,6 +38,9 @@ export const SITE = {
     { name: "Additions", desc: "Concrete work for home and building additions." },
     { name: "Block Work", desc: "Solid block construction for walls and structures." },
     { name: "Retaining Walls", desc: "Built to hold ground and look good doing it." },
+    { name: "Pool Decks", desc: "New pool decks and replacement of cracked or root-lifted decking." },
+    { name: "Concrete Repair", desc: "Repair and replacement of damaged concrete sections." },
+    { name: "Gravel Delivery", desc: "Gravel delivered for driveways, pads and site work." },
   ],
 } as const;
 

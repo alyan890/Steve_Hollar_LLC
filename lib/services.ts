@@ -342,6 +342,92 @@ export const SERVICES: Service[] = [
       },
     ],
   },
+  {
+    slug: "pool-decks",
+    name: "Pool Decks",
+    title: "Concrete Pool Decks in Apopka, FL",
+    metaDescription:
+      "Concrete pool deck installation, replacement and repair in Apopka, FL and across Orange, Seminole & Lake Counties. Tree-root damage fixed right. Free estimates.",
+    h1: "Concrete Pool Decks in Apopka, FL",
+    intro: [
+      "Your pool deck has to stand up to Florida sun, water and bare feet every day. Steve Hollar Concrete pours new concrete pool decks and replaces cracked or lifted ones for homeowners in Apopka and across Orange, Seminole and Lake Counties.",
+      "When tree roots have pushed up a deck, we remove the damaged sections and the roots causing the problem before pouring new concrete, so the problem does not come straight back.",
+    ],
+    included: [
+      "Free on-site estimate",
+      "Removal and haul-away of damaged decking",
+      "Root removal where roots lifted the old deck",
+      "Base preparation, forming and pour, sloped to drain away from the pool",
+      "Finishing, control joints and cleanup",
+    ],
+    idealFor: [
+      "Replacing a cracked or uneven pool deck",
+      "Extending the deck around an existing pool",
+      "Fixing sections lifted by tree roots",
+    ],
+    images: [
+      { src: P("20260605_094536"), alt: "Outdoor concrete flatwork by Steve Hollar Concrete" },
+      { src: P("20260702_083108"), alt: "Finished outdoor concrete slab in Central Florida" },
+      { src: P("WhatsApp Image 2026-08-21 at 4.48.23 AM"), alt: "Concrete project by Steve Hollar Concrete" },
+    ],
+    faqs: [
+      {
+        q: "Can you fix a pool deck lifted by tree roots?",
+        a: "Yes. We break out the damaged decking, remove the roots that lifted it and pour new concrete. We have done this kind of repair for homeowners in the Apopka area.",
+      },
+      {
+        q: "How much does a new pool deck cost?",
+        a: "It depends on the size of the deck, how much old concrete has to come out and the finish. We give free on-site estimates with a clear price before work starts.",
+      },
+      {
+        q: "Do you work around the pool safely?",
+        a: "Yes. We protect the pool and coping during demolition and pour, and clean up when the job is done.",
+      },
+    ],
+  },
+  {
+    slug: "concrete-repair",
+    name: "Concrete Repair",
+    title: "Concrete Repair in Apopka, FL",
+    metaDescription:
+      "Concrete repair and section replacement for driveways, sidewalks, patios and pool decks in Apopka, FL and across Orange, Seminole & Lake Counties. Free estimates.",
+    h1: "Concrete Repair in Apopka, FL",
+    intro: [
+      "Cracked, sunken or broken concrete is a trip hazard and an eyesore. Steve Hollar Concrete repairs and replaces damaged sections of driveways, sidewalks, patios and pool decks across Orange, Seminole and Lake Counties.",
+      "Often the fix is to cut out and replace only the damaged sections instead of the whole slab. We look at what caused the damage, such as tree roots, drainage or a poor base, and fix that too, because if we break it, we fix it.",
+    ],
+    included: [
+      "Free on-site assessment of the damage and its cause",
+      "Cutting and removal of damaged sections",
+      "Root removal and base repair where needed",
+      "Pouring and finishing new sections",
+      "Cleanup and haul-away",
+    ],
+    idealFor: [
+      "Driveway sections that cracked or sank",
+      "Sidewalks and walkways lifted by roots",
+      "Damaged patio and pool deck sections",
+    ],
+    images: [
+      { src: P("20260527_130331"), alt: "Concrete demolition and site preparation" },
+      { src: P("20250627_103248"), alt: "Repoured concrete driveway by Steve Hollar Concrete" },
+      { src: P("20210922_154818"), alt: "Concrete walkway by Steve Hollar Concrete" },
+    ],
+    faqs: [
+      {
+        q: "Should I repair or replace my concrete?",
+        a: "If the damage is limited to a few sections, replacing just those sections is usually the most cost-effective fix. If most of the slab is cracked or sinking, full replacement often makes more sense. We will tell you honestly during a free estimate.",
+      },
+      {
+        q: "Will the new section match the old concrete?",
+        a: "New concrete is lighter at first and blends in over time as it weathers. We finish new sections to match the existing surface as closely as possible.",
+      },
+      {
+        q: "Can you remove just part of my driveway?",
+        a: "Yes. We regularly remove and repour individual driveway sections, including hard-to-reach areas.",
+      },
+    ],
+  },
 ];
 
 export const getService = (slug: string) => SERVICES.find((s) => s.slug === slug);
