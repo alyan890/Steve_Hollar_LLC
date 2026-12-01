@@ -1,16 +1,7 @@
 import Link from "next/link";
 import { SITE } from "@/lib/site";
-
-const SERVICES = [
-  "Slabs",
-  "Driveways",
-  "Patios",
-  "Sidewalks",
-  "Grading",
-  "Additions",
-  "Block Work",
-  "Retaining Walls",
-];
+import { SERVICES as SERVICE_PAGES } from "@/lib/services";
+import { AREAS } from "@/lib/areas";
 
 export default function Footer() {
   return (
@@ -40,8 +31,10 @@ export default function Footer() {
         <div>
           <p className="font-mono text-xs uppercase tracking-widest text-safety-green mb-3">Services</p>
           <ul className="space-y-2 text-sm text-off-white/80 grid grid-cols-2 gap-x-4">
-            {SERVICES.map((s) => (
-              <li key={s}>{s}</li>
+            {SERVICE_PAGES.map((s) => (
+              <li key={s.slug}>
+                <Link href={`/services/${s.slug}`} className="hover:text-safety-green">{s.name}</Link>
+              </li>
             ))}
           </ul>
         </div>
@@ -58,7 +51,15 @@ export default function Footer() {
               </a>
             </li>
             <li className="text-concrete-light">Based in {SITE.city}, {SITE.state} {SITE.zip}</li>
-            <li className="text-concrete-light">Serving {SITE.serviceAreaText}</li>
+            <li className="text-concrete-light">
+              Serving{" "}
+              {AREAS.map((a, i) => (
+                <span key={a.slug}>
+                  <Link href={`/service-areas/${a.slug}`} className="hover:text-safety-green underline">{a.name.replace(" County", "")}</Link>
+                  {i < AREAS.length - 2 ? ", " : i === AREAS.length - 2 ? " & " : " Counties"}
+                </span>
+              ))}
+            </li>
             <li className="pt-1 text-xs">Licensed &amp; Insured &middot; Free Estimates</li>
           </ul>
         </div>

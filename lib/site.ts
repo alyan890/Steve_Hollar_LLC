@@ -18,13 +18,15 @@ export const SITE = {
   slogan: "When you're done with the rest, Hollar for the best!",
   description:
     "Family-owned, 3rd generation concrete contractor based in Apopka, FL, serving Orange, Seminole & Lake Counties. Driveways, slabs, patios, sidewalks, block work, retaining walls & grading. Licensed & insured. Free estimates.",
-  // TODO: replace with the short review link from Google Business Profile
-  // (Business Profile > "Ask for reviews" > copy link, e.g. https://g.page/r/XXXX/review).
-  reviewUrl:
-    "https://www.google.com/search?q=steve+hollar+concrete+llc+reviews",
+  // Short review link from Google Business Profile ("Ask for reviews").
+  reviewUrl: "https://g.page/r/CenHyrNSMhU5EBM/review",
+  googleMapsUrl: "https://www.google.com/maps?cid=4113249165457934313",
+  angiUrl: "https://angi.com/companylist/us/fl/apopka/steve-hollar-inc-reviews-7595868.htm",
   // Public profiles that describe the same business (used in schema `sameAs`).
   // Add the Google Business Profile, BBB profile, Facebook, etc. when available.
   sameAs: [
+    "https://www.google.com/maps?cid=4113249165457934313",
+    "https://www.facebook.com/SteveHollarConcreteLLC",
     "https://angi.com/companylist/us/fl/apopka/steve-hollar-inc-reviews-7595868.htm",
   ],
   services: [

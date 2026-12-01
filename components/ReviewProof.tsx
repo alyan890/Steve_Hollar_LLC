@@ -10,8 +10,8 @@ export default function ReviewProof({ limit }: { limit?: number }) {
   if (list.length === 0) {
     const cards = [
       { title: "BBB A+", text: "Accredited business with an A+ rating from the Better Business Bureau." },
-      { title: "5.0 on Angi", text: "Rated 5 out of 5 by homeowners on Angi.", href: SITE.sameAs[0] },
-      { title: "Google Reviews", text: "See what our customers in Central Florida say on Google.", href: SITE.reviewUrl },
+      { title: "5.0 on Angi", text: "Rated 5 out of 5 by homeowners on Angi.", href: SITE.angiUrl },
+      { title: "5.0 on Google", text: "Rated 5 stars by customers on Google.", href: SITE.googleMapsUrl },
     ];
     return (
       <div className="grid md:grid-cols-3 gap-6">
