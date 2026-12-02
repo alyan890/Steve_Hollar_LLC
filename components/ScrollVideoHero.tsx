@@ -48,7 +48,7 @@ export default function ScrollVideoHero() {
         muted
         playsInline
         preload="metadata"
-        poster="/optimized/20251006_163431.webp"
+        poster="/optimized/hero-poster.webp"
         className="absolute inset-0 z-0 h-full w-full object-cover"
       >
         <source src="/video/vecteezy_house-rotating-background_2019515.mp4" type="video/mp4" />

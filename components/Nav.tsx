@@ -34,7 +34,7 @@ export default function Nav() {
     >
       <div className="mx-auto max-w-7xl px-6 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 min-w-0">
-          <img src="/logo.png" alt="Hollar Concrete logo" className="h-20 w-auto flex-shrink-0" />
+          <img src="/optimized/logo-nav.webp" alt="Steve Hollar Concrete logo" width={134} height={80} fetchPriority="high" className="h-20 w-auto flex-shrink-0" />
           <span className="hidden md:inline-block font-display text-2xl tracking-wide text-off-white min-w-0 truncate">
             STEVE HOLLAR <span className="text-safety-green">CONCRETE LLC</span>
           </span>

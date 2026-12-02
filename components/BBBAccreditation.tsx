@@ -20,18 +20,30 @@ export default function BBBAccreditation() {
           </div>
           <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
             <img
-              src="/BBB1.png"
+              src="/optimized/bbb1-sm.webp"
               alt="BBB Accreditation Logo"
+              width={96}
+              height={96}
+              loading="lazy"
+              decoding="async"
               className="h-20 md:h-24 w-auto object-contain"
             />
             <img
-              src="/BBB2.png"
+              src="/optimized/bbb2-sm.webp"
               alt="BBB Accreditation Logo"
+              width={64}
+              height={96}
+              loading="lazy"
+              decoding="async"
               className="h-20 md:h-24 w-auto object-contain"
             />
             <img
-              src="/BBB3.png"
+              src="/optimized/bbb3-sm.webp"
               alt="BBB Accreditation Logo"
+              width={269}
+              height={96}
+              loading="lazy"
+              decoding="async"
               className="h-20 md:h-24 w-auto object-contain"
             />
           </div>
