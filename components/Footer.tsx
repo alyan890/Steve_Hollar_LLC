@@ -24,6 +24,7 @@ export default function Footer() {
             <li><Link href="/gallery" className="hover:text-safety-green">Gallery</Link></li>
             <li><Link href="/reviews" className="hover:text-safety-green">Reviews</Link></li>
             <li><Link href="/about" className="hover:text-safety-green">About Us</Link></li>
+            <li><Link href="/blog" className="hover:text-safety-green">Concrete Tips (Blog)</Link></li>
             <li><Link href="/contact" className="hover:text-safety-green">Contact</Link></li>
           </ul>
         </div>

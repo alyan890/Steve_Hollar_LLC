@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { absoluteUrl } from "@/lib/site";
 import { SERVICES } from "@/lib/services";
 import { AREAS } from "@/lib/areas";
+import { POSTS } from "@/lib/posts";
 
 // Required with `output: "export"`: build this file once as a static file.
 export const dynamic = "force-static";
@@ -16,6 +17,8 @@ const ROUTES: { path: string; priority: number; changeFrequency: "weekly" | "mon
   ...SERVICES.map((s) => ({ path: `/services/${s.slug}`, priority: 0.9, changeFrequency: "monthly" as const })),
   { path: "/service-areas", priority: 0.8, changeFrequency: "monthly" },
   ...AREAS.map((a) => ({ path: `/service-areas/${a.slug}`, priority: 0.8, changeFrequency: "monthly" as const })),
+  { path: "/blog", priority: 0.7, changeFrequency: "weekly" },
+  ...POSTS.map((p) => ({ path: `/blog/${p.slug}`, priority: 0.7, changeFrequency: "monthly" as const })),
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
