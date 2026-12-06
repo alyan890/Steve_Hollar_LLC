@@ -8,20 +8,20 @@ import Analytics from "@/components/Analytics";
 import { SITE } from "@/lib/site";
 
 const anton = localFont({
-  src: "../public/fonts/Anton-Regular.ttf",
+  src: "../public/fonts/Anton-Regular.woff2",
   variable: "--font-anton",
   weight: "400",
   display: "swap",
 });
 
 const workSans = localFont({
-  src: "../public/fonts/WorkSans-Variable.ttf",
+  src: "../public/fonts/WorkSans-Variable.woff2",
   variable: "--font-work-sans",
   display: "swap",
 });
 
 const jetbrains = localFont({
-  src: "../public/fonts/JetBrainsMono-Variable.ttf",
+  src: "../public/fonts/JetBrainsMono-Variable.woff2",
   variable: "--font-jetbrains",
   display: "swap",
 });
