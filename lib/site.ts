@@ -17,7 +17,7 @@ export const SITE = {
   serviceAreaText: "Orange, Seminole & Lake Counties",
   slogan: "When you're done with the rest, Hollar for the best!",
   description:
-    "Family-owned, 3rd generation concrete contractor based in Apopka, FL, serving Orange, Seminole & Lake Counties. Driveways, slabs, patios, sidewalks, block work, retaining walls & grading. Licensed & insured. Free estimates.",
+    "Family-owned, 3rd generation concrete contractor based in Apopka, FL, serving Orlando and all of Orange, Seminole & Lake Counties. Driveways, slabs, patios, sidewalks, block work, retaining walls & grading. Licensed & insured. Free estimates.",
   // Short review link from Google Business Profile ("Ask for reviews").
   reviewUrl: "https://g.page/r/CenHyrNSMhU5EBM/review",
   googleMapsUrl: "https://www.google.com/maps?cid=4113249165457934313",

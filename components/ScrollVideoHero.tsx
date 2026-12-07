@@ -58,7 +58,7 @@ export default function ScrollVideoHero() {
 
       <div ref={contentRef} className="absolute inset-0 z-10 flex flex-col items-center justify-center px-6 text-center will-change-transform">
         <h1 className="mb-4 font-mono text-sm uppercase tracking-[0.3em] text-safety-green">
-          Concrete Contractor in Apopka, FL &middot; 3rd Generation
+          Concrete Contractor in Orlando &amp; Apopka, FL &middot; 3rd Generation
         </h1>
 
         <p className="font-display text-[13vw] leading-[0.9] text-steel-blue-bright drop-shadow-[0_2px_10px_rgba(14,17,16,0.85)] md:text-[7vw]">

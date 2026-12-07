@@ -8,6 +8,7 @@ import FaqSection from "@/components/FaqSection";
 import JsonLd from "@/components/JsonLd";
 import { AREAS, getArea } from "@/lib/areas";
 import { SERVICES } from "@/lib/services";
+import { CITIES } from "@/lib/cities";
 import { SITE } from "@/lib/site";
 import { breadcrumbSchema } from "@/lib/breadcrumbs";
 
@@ -45,9 +46,16 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
           ))}
           <h2 className="font-display text-3xl mt-10 mb-4">CITIES WE SERVE IN {a.name.toUpperCase()}</h2>
           <ul className="flex flex-wrap gap-3">
-            {a.cities.map((c) => (
-              <li key={c} className="border border-concrete/30 px-4 py-2 font-mono text-sm uppercase tracking-wide">{c}</li>
-            ))}
+            {a.cities.map((c) => {
+              const page = CITIES.find((x) => x.name === c);
+              return page ? (
+                <li key={c}>
+                  <Link href={`/concrete-contractor/${page.slug}`} className="block border border-safety-green px-4 py-2 font-mono text-sm uppercase tracking-wide hover:bg-safety-green hover:text-caution-black">{c}</Link>
+                </li>
+              ) : (
+                <li key={c} className="border border-concrete/30 px-4 py-2 font-mono text-sm uppercase tracking-wide">{c}</li>
+              );
+            })}
           </ul>
           <div className="flex flex-col sm:flex-row gap-4 mt-10">
             <a href={`tel:${SITE.phone}`} className="bg-safety-green text-caution-black font-mono font-bold uppercase tracking-wider px-8 py-4 text-center hover:bg-steel-blue-bright hover:text-off-white transition-colors">

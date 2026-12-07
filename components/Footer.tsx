@@ -1,3 +1,4 @@
+import { CITIES } from "@/lib/cities";
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import { SERVICES as SERVICE_PAGES } from "@/lib/services";
@@ -58,6 +59,14 @@ export default function Footer() {
                 <span key={a.slug}>
                   <Link href={`/service-areas/${a.slug}`} className="hover:text-safety-green underline">{a.name.replace(" County", "")}</Link>
                   {i < AREAS.length - 2 ? ", " : i === AREAS.length - 2 ? " & " : " Counties"}
+                </span>
+              ))}
+            </li>
+            <li className="text-concrete-light text-xs leading-relaxed">
+              {CITIES.map((c, i) => (
+                <span key={c.slug}>
+                  <Link href={`/concrete-contractor/${c.slug}`} className="hover:text-safety-green">{c.name}</Link>
+                  {i < CITIES.length - 1 ? " · " : ""}
                 </span>
               ))}
             </li>

@@ -9,9 +9,9 @@ import { SITE } from "@/lib/site";
 import { breadcrumbSchema } from "@/lib/breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Concrete Services in Apopka, FL",
+  title: "Concrete Services in Orlando & Apopka, FL",
   description:
-    "Concrete driveways, patios, slabs, foundations, sidewalks, block work, retaining walls, grading and additions in Apopka, FL and across Orange, Seminole & Lake Counties.",
+    "Concrete driveways, patios, slabs, foundations, sidewalks, block work, retaining walls, grading and additions in Orlando, Apopka and across Orange, Seminole & Lake Counties.",
   alternates: { canonical: "/services" },
 };
 

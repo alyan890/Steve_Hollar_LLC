@@ -26,7 +26,7 @@ const jetbrains = localFont({
   display: "swap",
 });
 
-const TITLE = "Concrete Contractor in Apopka, FL | Steve Hollar Concrete LLC";
+const TITLE = "Concrete Contractor in Orlando & Apopka, FL | Steve Hollar Concrete LLC";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),

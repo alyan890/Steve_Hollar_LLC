@@ -8,7 +8,7 @@ import ReviewProof from "@/components/ReviewProof";
 export const metadata: Metadata = {
   title: "Customer Reviews",
   description:
-    "Read reviews of Steve Hollar Concrete LLC, a BBB A+ accredited concrete contractor in Apopka, FL serving Orange, Seminole & Lake Counties.",
+    "Read reviews of Steve Hollar Concrete LLC, a BBB A+ accredited concrete contractor in Apopka, FL serving Orlando and Orange, Seminole & Lake Counties.",
   alternates: { canonical: "/reviews" },
 };
 

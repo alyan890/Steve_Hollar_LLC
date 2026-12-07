@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CITIES } from "@/lib/cities";
 import Link from "next/link";
 import PageHeader from "@/components/PageHeader";
 import CtaBand from "@/components/CtaBand";
@@ -24,6 +25,18 @@ export default function AreasIndex() {
               <p className="text-concrete-light mt-3 text-sm">{a.cities.join(" · ")}</p>
             </Link>
           ))}
+        </div>
+        <div className="mx-auto max-w-7xl px-6 mt-16">
+          <h2 className="font-display text-3xl md:text-4xl mb-6">CITIES WE SERVE</h2>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
+            {CITIES.map((c) => (
+              <li key={c.slug}>
+                <Link href={`/concrete-contractor/${c.slug}`} className="block border border-concrete/30 px-4 py-3 hover:border-safety-green hover:text-safety-green">
+                  {c.name}, FL
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
       <CtaBand />

@@ -22,10 +22,10 @@ export const SERVICES: Service[] = [
   {
     slug: "concrete-driveways",
     name: "Concrete Driveways",
-    title: "Concrete Driveways in Apopka, FL",
+    title: "Concrete Driveways in Orlando & Apopka, FL",
     metaDescription:
-      "New concrete driveways and driveway replacement in Apopka, FL and across Orange, Seminole & Lake Counties. Family-owned, licensed & insured, BBB A+. Free estimates.",
-    h1: "Concrete Driveways in Apopka, FL",
+      "New concrete driveways, driveway replacement and driveway extensions in Orlando, Apopka and across Orange, Seminole & Lake Counties. Family-owned, licensed & insured, BBB A+. Free estimates.",
+    h1: "Concrete Driveways in Orlando & Apopka, FL",
     intro: [
       "Your driveway takes a beating every day: cars, trucks, Florida heat and heavy summer rain. Steve Hollar Concrete pours new driveways and replaces old, cracked ones for homeowners in Apopka and across Orange, Seminole and Lake Counties.",
       "We are a family-owned, father-and-son crew with 85+ years of combined experience. Every driveway starts with proper demolition, base preparation and reinforcement, because that is what decides whether a driveway lasts for decades or cracks in a few years.",
@@ -69,10 +69,10 @@ export const SERVICES: Service[] = [
   {
     slug: "concrete-patios",
     name: "Concrete Patios",
-    title: "Concrete Patios in Apopka, FL",
+    title: "Concrete Patios in Orlando & Apopka, FL",
     metaDescription:
-      "Concrete patios and patio extensions in Apopka, FL and across Orange, Seminole & Lake Counties. Proper base prep, clean finish, free estimates. BBB A+.",
-    h1: "Concrete Patios in Apopka, FL",
+      "Concrete patios and patio extensions in Orlando, Apopka and across Orange, Seminole & Lake Counties. Proper base prep, clean finish, free estimates. BBB A+.",
+    h1: "Concrete Patios in Orlando & Apopka, FL",
     intro: [
       "A concrete patio is one of the simplest ways to get more out of your backyard in Central Florida. Steve Hollar Concrete builds new patios and extends existing ones for homeowners in Apopka and across Orange, Seminole and Lake Counties.",
       "We take care of everything from layout to cleanup. Each patio is poured on a properly prepared, compacted base so it stays level and drains away from your home.",
@@ -112,10 +112,10 @@ export const SERVICES: Service[] = [
   {
     slug: "concrete-slabs",
     name: "Concrete Slabs & Foundations",
-    title: "Concrete Slabs, Foundations & Footers in Apopka, FL",
+    title: "Concrete Slabs, Foundations & Footers in Orlando & Apopka, FL",
     metaDescription:
-      "Concrete slabs, foundations and footers in Apopka, FL for homes, garages, sheds and commercial projects. Orange, Seminole & Lake Counties. Free estimates.",
-    h1: "Concrete Slabs, Foundations & Footers in Apopka, FL",
+      "Concrete slabs, foundations and footers in Orlando, Apopka and Central Florida for homes, garages, sheds and commercial projects. Orange, Seminole & Lake Counties. Free estimates.",
+    h1: "Concrete Slabs, Foundations & Footers in Orlando & Apopka, FL",
     intro: [
       "Everything built on a slab depends on how well that slab was formed and poured. Steve Hollar Concrete pours slabs, foundations and footers for homes, garages, sheds, carports and commercial projects across Orange, Seminole and Lake Counties.",
       "Our process is disciplined: proper forming, subgrade preparation, reinforcement placement and a controlled pour. We coordinate with your builder and other trades to keep the project on schedule.",
@@ -155,10 +155,10 @@ export const SERVICES: Service[] = [
   {
     slug: "sidewalks-walkways",
     name: "Sidewalks & Walkways",
-    title: "Concrete Sidewalks & Walkways in Apopka, FL",
+    title: "Concrete Sidewalks & Walkways in Orlando & Apopka, FL",
     metaDescription:
-      "Residential and commercial concrete sidewalks and walkways in Apopka, FL and across Orange, Seminole & Lake Counties. Clean, code-compliant work. Free estimates.",
-    h1: "Concrete Sidewalks & Walkways in Apopka, FL",
+      "Residential and commercial concrete sidewalks and walkways in Orlando, Apopka and across Orange, Seminole & Lake Counties. Clean, code-compliant work. Free estimates.",
+    h1: "Concrete Sidewalks & Walkways in Orlando & Apopka, FL",
     intro: [
       "Steve Hollar Concrete pours clean, code-compliant sidewalks and walkways for homes and commercial properties in Apopka and across Orange, Seminole and Lake Counties.",
       "From a front walkway to a sidewalk on a commercial property, we prepare the base properly, set the right slope for drainage and leave a clean, even finish.",
@@ -193,10 +193,10 @@ export const SERVICES: Service[] = [
   {
     slug: "block-work",
     name: "Block Work",
-    title: "Concrete Block Work in Apopka, FL",
+    title: "Concrete Block Work in Orlando & Apopka, FL",
     metaDescription:
-      "Concrete block walls and block construction in Apopka, FL and across Orange, Seminole & Lake Counties. Residential & commercial. Free estimates.",
-    h1: "Concrete Block Work in Apopka, FL",
+      "Concrete block walls and block construction in Orlando, Apopka and across Orange, Seminole & Lake Counties. Residential & commercial. Free estimates.",
+    h1: "Concrete Block Work in Orlando & Apopka, FL",
     intro: [
       "Steve Hollar Concrete builds solid concrete block walls and structures for homes and businesses in Apopka and across Orange, Seminole and Lake Counties.",
       "Block work is only as good as what is under it, so we handle the footers, the layout and the block construction as one job.",
@@ -231,10 +231,10 @@ export const SERVICES: Service[] = [
   {
     slug: "retaining-walls",
     name: "Retaining Walls",
-    title: "Retaining Walls in Apopka, FL",
+    title: "Retaining Walls in Orlando & Apopka, FL",
     metaDescription:
-      "Concrete and block retaining walls in Apopka, FL and across Orange, Seminole & Lake Counties. Built to hold ground and control erosion. Free estimates.",
-    h1: "Retaining Walls in Apopka, FL",
+      "Concrete and block retaining walls in Orlando, Apopka and across Orange, Seminole & Lake Counties. Built to hold ground and control erosion. Free estimates.",
+    h1: "Retaining Walls in Orlando & Apopka, FL",
     intro: [
       "A retaining wall holds back soil, levels out a sloped yard and helps control erosion during Florida's heavy rains. Steve Hollar Concrete builds retaining walls for homes and businesses across Orange, Seminole and Lake Counties.",
       "We build walls to hold ground and look good doing it, with a proper footer and attention to drainage behind the wall.",
@@ -269,10 +269,10 @@ export const SERVICES: Service[] = [
   {
     slug: "site-grading",
     name: "Site Grading & Prep",
-    title: "Site Grading & Site Prep in Apopka, FL",
+    title: "Site Grading & Site Prep in Orlando & Apopka, FL",
     metaDescription:
-      "Site grading, site preparation, demolition and cleanup in Apopka, FL and across Orange, Seminole & Lake Counties. Get your site ready for concrete. Free estimates.",
-    h1: "Site Grading & Site Prep in Apopka, FL",
+      "Site grading, site preparation, demolition and cleanup in Orlando, Apopka and across Orange, Seminole & Lake Counties. Get your site ready for concrete. Free estimates.",
+    h1: "Site Grading & Site Prep in Orlando & Apopka, FL",
     intro: [
       "Good concrete starts with a good site. Steve Hollar Concrete handles site preparation, grading, demolition and cleanup to get properties ready for concrete or construction across Orange, Seminole and Lake Counties.",
       "We remove old slabs and debris, sort and haul it away, and grade the site so water drains the right way.",
@@ -307,10 +307,10 @@ export const SERVICES: Service[] = [
   {
     slug: "home-additions",
     name: "Additions",
-    title: "Concrete for Home Additions in Apopka, FL",
+    title: "Concrete for Home Additions in Orlando & Apopka, FL",
     metaDescription:
-      "Concrete foundations, slabs and block work for home and building additions in Apopka, FL and across Orange, Seminole & Lake Counties. Free estimates.",
-    h1: "Concrete for Home Additions in Apopka, FL",
+      "Concrete foundations, slabs and block work for home and building additions in Orlando, Apopka and across Orange, Seminole & Lake Counties. Free estimates.",
+    h1: "Concrete for Home Additions in Orlando & Apopka, FL",
     intro: [
       "Adding a room, garage or building? Steve Hollar Concrete handles the concrete work for home and building additions across Orange, Seminole and Lake Counties: footers, foundations, slabs and block work.",
       "We coordinate with your builder and other trades, and tie the new work into the existing structure the right way.",
@@ -345,10 +345,10 @@ export const SERVICES: Service[] = [
   {
     slug: "pool-decks",
     name: "Pool Decks",
-    title: "Concrete Pool Decks in Apopka, FL",
+    title: "Concrete Pool Decks in Orlando & Apopka, FL",
     metaDescription:
-      "Concrete pool deck installation, replacement and repair in Apopka, FL and across Orange, Seminole & Lake Counties. Tree-root damage fixed right. Free estimates.",
-    h1: "Concrete Pool Decks in Apopka, FL",
+      "Concrete pool deck installation, replacement and repair in Orlando, Apopka and across Orange, Seminole & Lake Counties. Tree-root damage fixed right. Free estimates.",
+    h1: "Concrete Pool Decks in Orlando & Apopka, FL",
     intro: [
       "Your pool deck has to stand up to Florida sun, water and bare feet every day. Steve Hollar Concrete pours new concrete pool decks and replaces cracked or lifted ones for homeowners in Apopka and across Orange, Seminole and Lake Counties.",
       "When tree roots have pushed up a deck, we remove the damaged sections and the roots causing the problem before pouring new concrete, so the problem does not come straight back.",
@@ -388,10 +388,10 @@ export const SERVICES: Service[] = [
   {
     slug: "concrete-repair",
     name: "Concrete Repair",
-    title: "Concrete Repair in Apopka, FL",
+    title: "Concrete Repair in Orlando & Apopka, FL",
     metaDescription:
-      "Concrete repair and section replacement for driveways, sidewalks, patios and pool decks in Apopka, FL and across Orange, Seminole & Lake Counties. Free estimates.",
-    h1: "Concrete Repair in Apopka, FL",
+      "Concrete driveway repair and section replacement for driveways, sidewalks, patios and pool decks in Orlando, Apopka and across Orange, Seminole & Lake Counties. Free estimates.",
+    h1: "Concrete Repair in Orlando & Apopka, FL",
     intro: [
       "Cracked, sunken or broken concrete is a trip hazard and an eyesore. Steve Hollar Concrete repairs and replaces damaged sections of driveways, sidewalks, patios and pool decks across Orange, Seminole and Lake Counties.",
       "Often the fix is to cut out and replace only the damaged sections instead of the whole slab. We look at what caused the damage, such as tree roots, drainage or a poor base, and fix that too, because if we break it, we fix it.",

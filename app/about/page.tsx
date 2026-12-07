@@ -7,7 +7,7 @@ import CtaBand from "@/components/CtaBand";
 export const metadata: Metadata = {
   title: "About Our Father & Son Concrete Team",
   description:
-    "Meet Steve Hollar Concrete LLC: a family-owned, father-son concrete team in Apopka, FL with 85+ years of combined experience, serving Orange, Seminole & Lake Counties.",
+    "Meet Steve Hollar Concrete LLC: a family-owned, father-son concrete team in Apopka, FL with 85+ years of combined experience, serving Orlando and Orange, Seminole & Lake Counties.",
   alternates: { canonical: "/about" },
 };
 
