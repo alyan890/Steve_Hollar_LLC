@@ -32,7 +32,7 @@ export const POSTS: Post[] = [
       "The short answer, why the 7-day and 28-day marks matter, and how Florida heat changes the way a new driveway should be cured.",
     shortAnswer:
       "As a general rule, you can walk on a new concrete driveway after 24 to 48 hours, drive a normal car on it after about 7 days, and park heavy vehicles (RVs, boat trailers, moving trucks, dumpsters) on it after about 28 days, when the concrete reaches its full design strength. Your contractor may adjust these times for the mix, thickness and weather on your pour.",
-    image: { src: "/optimized/20250627_103248.webp", alt: "New concrete driveway poured by Steve Hollar Concrete" },
+    image: { src: "/work/new-concrete-driveway-garage.webp", alt: "New concrete driveway poured by Steve Hollar Concrete" },
     sections: [
       {
         h2: "The timeline, step by step",
@@ -98,7 +98,7 @@ export const POSTS: Post[] = [
       "Shrinkage, soil, roots and heat — what causes cracks in Florida driveways and patios, and how to tell a normal crack from a problem.",
     shortAnswer:
       "Almost all concrete cracks a little, because concrete shrinks as it cures. That is why contractors cut control joints — so the cracks happen in straight lines where you want them. In Central Florida, cracks are also caused by sandy soil that settles or washes out, tree roots, heavy loads, and fast drying in the heat. Thin hairline cracks are usually cosmetic; wide, growing or uneven cracks usually point to a base or drainage problem.",
-    image: { src: "/optimized/20210922_154818.webp", alt: "Concrete walkway by Steve Hollar Concrete" },
+    image: { src: "/work/cracked-driveway-before-replacement.webp", alt: "Cracked concrete driveway in Central Florida" },
     sections: [
       {
         h2: "The most common causes",
@@ -160,7 +160,7 @@ export const POSTS: Post[] = [
       "A plain comparison of poured concrete and pavers for Central Florida patios and pool decks — upkeep, durability, repairs and looks.",
     shortAnswer:
       "Both work well in Florida. A poured concrete patio is one solid surface, so there are no joints for weeds or ants to come through and less to maintain; it usually costs less to install. Pavers can be lifted and replaced one at a time and have no large slab to crack, but the sand joints need upkeep and individual pavers can shift or sink over time. The right choice depends on your budget, the look you want and how much maintenance you'll do.",
-    image: { src: "/optimized/20260702_083108.webp", alt: "Outdoor concrete patio by Steve Hollar Concrete" },
+    image: { src: "/work/concrete-pool-deck-finished.webp", alt: "Finished concrete patio and pool deck by Steve Hollar Concrete" },
     sections: [
       {
         h2: "Poured concrete: the case for it",

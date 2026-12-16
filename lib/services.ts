@@ -16,7 +16,7 @@ export type Service = {
   faqs: Faq[];
 };
 
-const P = (f: string) => `/optimized/${f}.webp`;
+const P = (f: string) => `/work/${f}.webp`;
 
 export const SERVICES: Service[] = [
   {
@@ -43,9 +43,9 @@ export const SERVICES: Service[] = [
       "New driveways for new construction",
     ],
     images: [
-      { src: P("20250627_103248"), alt: "New concrete driveway poured by Steve Hollar Concrete" },
-      { src: P("WhatsApp Image 2026-08-18 at 10.27.31 PM"), alt: "Residential concrete driveway pour in Central Florida" },
-      { src: P("WhatsApp Image 2026-08-21 at 4.48.20 AM"), alt: "Concrete driveway project by Steve Hollar Concrete" },
+      { src: P("new-concrete-driveway-garage"), alt: "New concrete driveway in front of a garage, poured by Steve Hollar Concrete" },
+      { src: P("new-concrete-driveway-apron"), alt: "New concrete driveway apron at a rural Central Florida property" },
+      { src: P("driveway-drainage-flume"), alt: "Concrete driveway with a drainage flume to carry rainwater away" },
     ],
     faqs: [
       {
@@ -90,9 +90,9 @@ export const SERVICES: Service[] = [
       "Front-entry pads and side-yard patios",
     ],
     images: [
-      { src: P("20260702_083108"), alt: "Outdoor concrete patio by Steve Hollar Concrete" },
-      { src: P("20260605_094536"), alt: "Backyard concrete patio project in Central Florida" },
-      { src: P("WhatsApp Image 2026-08-18 at 10.27.31 PM (1)"), alt: "Concrete patio extension" },
+      { src: P("concrete-pool-deck-finished"), alt: "Finished backyard concrete patio and pool deck with control joints" },
+      { src: P("new-concrete-pool-deck"), alt: "New concrete patio and pool deck behind a screened porch" },
+      { src: P("pool-deck-fresh-pour"), alt: "Freshly poured concrete patio slab beside a home" },
     ],
     faqs: [
       {
@@ -133,9 +133,9 @@ export const SERVICES: Service[] = [
       "Equipment pads and commercial slabs",
     ],
     images: [
-      { src: P("20251006_163431"), alt: "Concrete slab installation by Steve Hollar Concrete" },
-      { src: P("WhatsApp Image 2026-08-18 at 10.27.32 PM"), alt: "Foundation slab work in Central Florida" },
-      { src: P("WhatsApp Image 2026-08-21 at 4.48.20 AM (2)"), alt: "Concrete slab pour" },
+      { src: P("concrete-slab-site-prep-forms"), alt: "Concrete slab site graded and formed with rebar ready for the pour" },
+      { src: P("concrete-slab-forms-ready"), alt: "Formed concrete slab area ready for pouring" },
+      { src: P("home-addition-concrete-floor"), alt: "Finished concrete floor slab inside a framed addition" },
     ],
     faqs: [
       {
@@ -176,8 +176,9 @@ export const SERVICES: Service[] = [
       "Commercial property sidewalks",
     ],
     images: [
-      { src: P("20210922_154818"), alt: "Concrete walkway by Steve Hollar Concrete" },
-      { src: P("20250627_103248"), alt: "Concrete flatwork project in Apopka area" },
+      { src: P("residential-concrete-sidewalk"), alt: "New residential concrete sidewalk along a lawn" },
+      { src: P("curved-concrete-walkway"), alt: "Curved concrete walkway through landscaping" },
+      { src: P("concrete-sidewalk-curb-install"), alt: "Concrete sidewalk and curb being installed with a mini excavator on site" },
     ],
     faqs: [
       {
@@ -213,9 +214,7 @@ export const SERVICES: Service[] = [
       "Commercial block work",
     ],
     images: [
-      { src: P("20260604_101016"), alt: "Masonry and concrete block work by Steve Hollar Concrete" },
-      { src: P("WhatsApp Image 2026-08-21 at 4.48.21 AM"), alt: "Concrete block installation" },
-      { src: P("WhatsApp Image 2026-08-21 at 4.48.23 AM (2)"), alt: "Masonry block project in Central Florida" },
+      { src: P("block-wall-opening-commercial-slab"), alt: "Concrete block wall with a new framed opening inside a commercial building" },
     ],
     faqs: [
       {
@@ -251,9 +250,8 @@ export const SERVICES: Service[] = [
       "Raised beds and landscape walls",
     ],
     images: [
-      { src: P("20260723_141440"), alt: "Concrete and masonry retaining wall project" },
-      { src: P("WhatsApp Image 2026-08-18 at 10.27.32 PM (1)"), alt: "Retaining wall construction by Steve Hollar Concrete" },
-      { src: P("WhatsApp Image 2026-08-21 at 4.48.21 AM (1)"), alt: "Retaining wall build in Central Florida" },
+      { src: P("concrete-driveway-culvert-crossing"), alt: "Concrete crossing with low side walls over a drainage ditch" },
+      { src: P("driveway-drainage-flume"), alt: "Concrete drainage flume built to control water and erosion" },
     ],
     faqs: [
       {
@@ -289,9 +287,9 @@ export const SERVICES: Service[] = [
       "Clearing a site for construction",
     ],
     images: [
-      { src: P("20260527_130331"), alt: "Site preparation project by Steve Hollar Concrete" },
-      { src: P("WhatsApp Image 2026-08-21 at 4.48.22 AM"), alt: "Site grading work in Central Florida" },
-      { src: P("WhatsApp Image 2026-08-21 at 4.48.24 AM"), alt: "Residential grading" },
+      { src: P("concrete-slab-site-prep-forms"), alt: "Graded and leveled site prepared for a concrete slab" },
+      { src: P("concrete-sidewalk-curb-install"), alt: "Site work with a mini excavator before pouring concrete" },
+      { src: P("concrete-driveway-culvert-crossing"), alt: "Site prep and concrete crossing at a ditch" },
     ],
     faqs: [
       {
@@ -328,8 +326,9 @@ export const SERVICES: Service[] = [
       "Commercial building additions",
     ],
     images: [
-      { src: P("20251006_163431"), alt: "Concrete slab for a building addition" },
-      { src: P("WhatsApp Image 2026-08-21 at 4.48.23 AM (1)"), alt: "Concrete slab work by Steve Hollar Concrete" },
+      { src: P("home-addition-concrete-floor"), alt: "Concrete floor slab poured inside a home addition" },
+      { src: P("interior-concrete-floor-pour"), alt: "Concrete floor being poured inside a building addition" },
+      { src: P("block-wall-opening-commercial-slab"), alt: "New opening cut in a block wall for an addition" },
     ],
     faqs: [
       {
@@ -366,9 +365,9 @@ export const SERVICES: Service[] = [
       "Fixing sections lifted by tree roots",
     ],
     images: [
-      { src: P("20260605_094536"), alt: "Outdoor concrete flatwork by Steve Hollar Concrete" },
-      { src: P("20260702_083108"), alt: "Finished outdoor concrete slab in Central Florida" },
-      { src: P("WhatsApp Image 2026-08-21 at 4.48.23 AM"), alt: "Concrete project by Steve Hollar Concrete" },
+      { src: P("new-concrete-pool-deck"), alt: "New concrete pool deck poured around an in-ground pool" },
+      { src: P("concrete-pool-deck-finished"), alt: "Finished concrete pool deck with control joints" },
+      { src: P("pool-deck-forming-4"), alt: "Pool deck area formed and ready for concrete" },
     ],
     faqs: [
       {
@@ -409,9 +408,9 @@ export const SERVICES: Service[] = [
       "Damaged patio and pool deck sections",
     ],
     images: [
-      { src: P("20260527_130331"), alt: "Concrete demolition and site preparation" },
-      { src: P("20250627_103248"), alt: "Repoured concrete driveway by Steve Hollar Concrete" },
-      { src: P("20210922_154818"), alt: "Concrete walkway by Steve Hollar Concrete" },
+      { src: P("cracked-driveway-before-replacement"), alt: "Cracked and settled concrete driveway before replacement" },
+      { src: P("new-concrete-driveway-garage"), alt: "Driveway after new concrete was poured" },
+      { src: P("residential-concrete-sidewalk"), alt: "Replaced section of residential concrete sidewalk" },
     ],
     faqs: [
       {

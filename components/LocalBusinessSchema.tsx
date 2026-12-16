@@ -11,7 +11,7 @@ export default function LocalBusinessSchema() {
     alternateName: SITE.shortName,
     url: SITE.url,
     logo: `${SITE.url}/logo.png`,
-    image: `${SITE.url}/optimized/20251006_163431.webp`,
+    image: `${SITE.url}/work/new-concrete-driveway-garage.webp`,
     description: SITE.description,
     slogan: SITE.slogan,
     telephone: SITE.phoneE164,
@@ -36,6 +36,8 @@ export default function LocalBusinessSchema() {
         itemOffered: { "@type": "Service", name: s.name, description: s.desc },
       })),
     },
+    founder: { "@type": "Person", name: "Steve Hollar", jobTitle: "Owner" },
+    priceRange: "Free estimates",
     sameAs: SITE.sameAs,
   };
 

@@ -16,25 +16,25 @@ const VALUES = [
     title: "New & Old Construction",
     desc:
       "From ground-up builds to updating existing concrete features, we scope the job, recommend durable solutions, and coordinate with other trades to keep the project moving.",
-    image: "/optimized/20250627_103248.webp",
+    image: "/work/new-concrete-driveway-garage.webp",
   },
   {
     title: "Demo & Haul Away",
     desc:
       "We safely remove old slabs and demo material, sort waste appropriately, and haul debris away so your site is clean and ready for the next phase.",
-    image: "/optimized/20260527_130331.webp",
+    image: "/work/cracked-driveway-before-replacement.webp",
   },
   {
     title: "Form, Prep & Pour",
     desc:
       "Proper forming, subgrade preparation, reinforcement placement, and controlled pours are essential — we follow disciplined steps to ensure long-term performance.",
-    image: "/optimized/20251006_163431.webp",
+    image: "/work/concrete-slab-site-prep-forms.webp",
   },
   {
     title: "If We Break It, We Fix It",
     desc:
       "Repairs and touch-ups are part of the job. We assess damage, recommend corrective measures, and perform repairs that restore strength and appearance.",
-    image: "/optimized/20260604_101016.webp",
+    image: "/work/concrete-sidewalk-curb-install.webp",
   },
 ];
 

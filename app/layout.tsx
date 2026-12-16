@@ -42,10 +42,10 @@ export const metadata: Metadata = {
     url: "/",
     images: [
       {
-        url: "/logo.png",
-        width: 512,
-        height: 512,
-        alt: "Steve Hollar Concrete LLC logo",
+        url: "/work/og-new-concrete-driveway.jpg",
+        width: 1200,
+        height: 630,
+        alt: "New concrete driveway by Steve Hollar Concrete LLC",
       },
     ],
     type: "website",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: SITE.description,
-    images: ["/logo.png"],
+    images: ["/work/og-new-concrete-driveway.jpg"],
   },
   // Google Search Console ownership (HTML tag method). Keep this, or verification is lost.
   verification: {

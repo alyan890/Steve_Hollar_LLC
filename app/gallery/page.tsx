@@ -9,38 +9,38 @@ import CtaBand from "@/components/CtaBand";
 const CATEGORIES = [
   "All",
   "Driveways",
+  "Pool Decks",
   "Patios",
+  "Sidewalks",
   "Slabs",
   "Block Work",
-  "Retaining Walls",
   "Grading",
+  "Repair",
 ];
 
 const PROJECTS = [
-  { title: "Concrete Driveway Project", category: "Driveways", tone: "from-steel-blue to-charcoal", image: "/optimized/20250627_103248.webp" },
-  { title: "Outdoor Patio Concrete Work", category: "Patios", tone: "from-concrete to-charcoal", image: "/optimized/20260702_083108.webp" },
-  { title: "Concrete Slab Installation", category: "Slabs", tone: "from-steel-blue-bright to-charcoal", image: "/optimized/20251006_163431.webp" },
-  { title: "Concrete & Masonry Project", category: "Retaining Walls", tone: "from-safety-green/40 to-charcoal", image: "/optimized/20260723_141440.webp" },
-  { title: "Site Preparation Project", category: "Grading", tone: "from-concrete to-charcoal", image: "/optimized/20260527_130331.webp" },
-  { title: "Masonry & Concrete Work", category: "Block Work", tone: "from-steel-blue to-charcoal", image: "/optimized/20260604_101016.webp" },
-  { title: "Driveway & Access Project", category: "Driveways", tone: "from-safety-green/40 to-charcoal", image: "/optimized/20260702_083108.webp" },
-  { title: "Outdoor Concrete Patio Project", category: "Patios", tone: "from-steel-blue-bright to-charcoal", image: "/optimized/20260605_094536.webp" },
-  { title: "Concrete Walkway Project", category: "Slabs", tone: "from-concrete to-charcoal", image: "/optimized/20210922_154818.webp" },
-  { title: "Residential Driveway Pour", category: "Driveways", tone: "from-steel-blue to-charcoal", image: "/optimized/WhatsApp Image 2026-08-18 at 10.27.31 PM.webp" },
-  { title: "Backyard Patio Extension", category: "Patios", tone: "from-concrete to-charcoal", image: "/optimized/WhatsApp Image 2026-08-18 at 10.27.31 PM (1).webp" },
-  { title: "Foundation Slab Work", category: "Slabs", tone: "from-steel-blue-bright to-charcoal", image: "/optimized/WhatsApp Image 2026-08-18 at 10.27.32 PM.webp" },
-  { title: "Retaining Wall Construction", category: "Retaining Walls", tone: "from-safety-green/40 to-charcoal", image: "/optimized/WhatsApp Image 2026-08-18 at 10.27.32 PM (1).webp" },
-  { title: "Concrete Driveway Project", category: "Driveways", tone: "from-steel-blue to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.20 AM.webp" },
-  { title: "Patio Concrete Installation", category: "Patios", tone: "from-concrete to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.20 AM (1).webp" },
-  { title: "Slab Pour Project", category: "Slabs", tone: "from-steel-blue-bright to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.20 AM (2).webp" },
-  { title: "Block Work Installation", category: "Block Work", tone: "from-steel-blue to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.21 AM.webp" },
-  { title: "Retaining Wall Build", category: "Retaining Walls", tone: "from-safety-green/40 to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.21 AM (1).webp" },
-  { title: "Site Grading Work", category: "Grading", tone: "from-concrete to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.22 AM.webp" },
-  { title: "Driveway Concrete Pour", category: "Driveways", tone: "from-steel-blue to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.22 AM (1).webp" },
-  { title: "Patio Extension Project", category: "Patios", tone: "from-concrete to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.23 AM.webp" },
-  { title: "Concrete Slab Work", category: "Slabs", tone: "from-steel-blue-bright to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.23 AM (1).webp" },
-  { title: "Masonry Block Project", category: "Block Work", tone: "from-steel-blue to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.23 AM (2).webp" },
-  { title: "Residential Grading", category: "Grading", tone: "from-concrete to-charcoal", image: "/optimized/WhatsApp Image 2026-08-21 at 4.48.24 AM.webp" },
+  { title: "New Concrete Driveway", category: "Driveways", tone: "from-steel-blue to-charcoal", image: "/work/new-concrete-driveway-garage.webp" },
+  { title: "Concrete Pool Deck", category: "Pool Decks", tone: "from-concrete to-charcoal", image: "/work/new-concrete-pool-deck.webp" },
+  { title: "Finished Pool Deck & Patio", category: "Patios", tone: "from-steel-blue-bright to-charcoal", image: "/work/concrete-pool-deck-finished.webp" },
+  { title: "Residential Sidewalk", category: "Sidewalks", tone: "from-safety-green/40 to-charcoal", image: "/work/residential-concrete-sidewalk.webp" },
+  { title: "Curved Concrete Walkway", category: "Sidewalks", tone: "from-steel-blue to-charcoal", image: "/work/curved-concrete-walkway.webp" },
+  { title: "Driveway Apron", category: "Driveways", tone: "from-concrete to-charcoal", image: "/work/new-concrete-driveway-apron.webp" },
+  { title: "Slab Prep & Forms", category: "Slabs", tone: "from-steel-blue-bright to-charcoal", image: "/work/concrete-slab-site-prep-forms.webp" },
+  { title: "Addition Floor Slab", category: "Slabs", tone: "from-safety-green/40 to-charcoal", image: "/work/home-addition-concrete-floor.webp" },
+  { title: "Interior Floor Pour", category: "Slabs", tone: "from-steel-blue to-charcoal", image: "/work/interior-concrete-floor-pour.webp" },
+  { title: "Block Wall Opening", category: "Block Work", tone: "from-concrete to-charcoal", image: "/work/block-wall-opening-commercial-slab.webp" },
+  { title: "Sidewalk & Curb Install", category: "Grading", tone: "from-steel-blue-bright to-charcoal", image: "/work/concrete-sidewalk-curb-install.webp" },
+  { title: "Drainage Flume", category: "Driveways", tone: "from-safety-green/40 to-charcoal", image: "/work/driveway-drainage-flume.webp" },
+  { title: "Concrete Ditch Crossing", category: "Grading", tone: "from-steel-blue to-charcoal", image: "/work/concrete-driveway-culvert-crossing.webp" },
+  { title: "Commercial Walkway", category: "Sidewalks", tone: "from-concrete to-charcoal", image: "/work/commercial-concrete-walkway.webp" },
+  { title: "Landscaped Walkway", category: "Sidewalks", tone: "from-steel-blue-bright to-charcoal", image: "/work/concrete-walkway-commercial-landscape.webp" },
+  { title: "New Concrete Path", category: "Sidewalks", tone: "from-safety-green/40 to-charcoal", image: "/work/new-concrete-walkway.webp" },
+  { title: "Fresh Patio Pour", category: "Patios", tone: "from-steel-blue to-charcoal", image: "/work/pool-deck-fresh-pour.webp" },
+  { title: "Pool Deck Forming", category: "Pool Decks", tone: "from-concrete to-charcoal", image: "/work/pool-deck-forming-3.webp" },
+  { title: "Pool Deck Forms Set", category: "Pool Decks", tone: "from-steel-blue-bright to-charcoal", image: "/work/pool-deck-forming-4.webp" },
+  { title: "Slab Formed for Pour", category: "Slabs", tone: "from-safety-green/40 to-charcoal", image: "/work/concrete-slab-forms-ready.webp" },
+  { title: "Concrete Drain Inlet", category: "Grading", tone: "from-steel-blue to-charcoal", image: "/work/concrete-drain-inlet.webp" },
+  { title: "Before: Cracked Driveway", category: "Repair", tone: "from-concrete to-charcoal", image: "/work/cracked-driveway-before-replacement.webp" },
 ];
 
 export default function GalleryPage() {
@@ -78,7 +78,7 @@ export default function GalleryPage() {
                 >
                   <Image
                     src={p.image}
-                    alt={p.title}
+                    alt={`${p.title} by Steve Hollar Concrete, Central Florida`}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover"

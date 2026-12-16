@@ -3,12 +3,12 @@ import Link from "next/link";
 import ScrollReveal from "./ScrollReveal";
 
 const PLACEHOLDER_TILES = [
-  { label: "Concrete Driveway", tone: "from-steel-blue to-charcoal", image: "/optimized/20250627_103248.webp" },
-  { label: "Outdoor Patio", tone: "from-concrete to-charcoal", image: "/optimized/20260702_083108.webp" },
-  { label: "Concrete & Masonry", tone: "from-safety-green/40 to-charcoal", image: "/optimized/20260723_141440.webp" },
-  { label: "Site Preparation", tone: "from-steel-blue-bright to-charcoal", image: "/optimized/20260527_130331.webp" },
-  { label: "Masonry Work", tone: "from-concrete to-charcoal", image: "/optimized/20260604_101016.webp" },
-  { label: "Concrete Walkway", tone: "from-safety-green/40 to-charcoal", image: "/optimized/20210922_154818.webp" },
+  { label: "New Concrete Driveway", tone: "from-steel-blue to-charcoal", image: "/work/new-concrete-driveway-garage.webp" },
+  { label: "Concrete Pool Deck", tone: "from-concrete to-charcoal", image: "/work/new-concrete-pool-deck.webp" },
+  { label: "Residential Sidewalk", tone: "from-safety-green/40 to-charcoal", image: "/work/residential-concrete-sidewalk.webp" },
+  { label: "Slab Prep & Forms", tone: "from-steel-blue-bright to-charcoal", image: "/work/concrete-slab-site-prep-forms.webp" },
+  { label: "Curved Walkway", tone: "from-steel-blue to-charcoal", image: "/work/curved-concrete-walkway.webp" },
+  { label: "Pool Deck & Patio", tone: "from-concrete to-charcoal", image: "/work/concrete-pool-deck-finished.webp" },
 ];
 
 export default function GalleryPreview() {
@@ -40,7 +40,7 @@ export default function GalleryPreview() {
               >
                 <Image
                   src={tile.image}
-                  alt={tile.label}
+                  alt={`${tile.label} by Steve Hollar Concrete`}
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover"

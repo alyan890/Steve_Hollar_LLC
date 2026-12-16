@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title,
     description: c.metaDescription,
     alternates: { canonical: `/concrete-contractor/${c.slug}` },
-    openGraph: { title, description: c.metaDescription, url: `/concrete-contractor/${c.slug}` },
+    openGraph: { title, description: c.metaDescription, url: `/concrete-contractor/${c.slug}`, images: ["/work/og-new-concrete-driveway.jpg"] },
   };
 }
 
